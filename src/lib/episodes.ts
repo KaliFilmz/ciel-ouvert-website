@@ -62,6 +62,7 @@ export const episodes: Episode[] = [
     description: "La Manivelle est une coopérative genevoise à but non lucratif qui propose l'emprunt de plus de 4 500 objets du quotidien.",
     category: "Économie sociale",
     logo: "/images/logos/la-manivelle.png",
+    videoUrl: "https://youtu.be/N5QLtzNZ1Ac",
   },
   {
     number: 6,
