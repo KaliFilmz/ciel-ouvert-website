@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const next = episodes[4];
+  const next = episodes[5];
   return (
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
@@ -97,7 +97,7 @@ function HomePage() {
         <section className="bg-ciel-pale py-16">
           <div className="mx-auto max-w-6xl px-6">
             <span className="eyebrow text-bleu-vif">
-              {next.videoUrl ? "Cinquième épisode — maintenant disponible" : "Cinquième épisode"}
+              {next.videoUrl ? "Sixième épisode — maintenant disponible" : "Sixième épisode"}
             </span>
             <div className="mt-6 overflow-hidden rounded-3xl bg-minuit">
               {next.videoUrl ? (

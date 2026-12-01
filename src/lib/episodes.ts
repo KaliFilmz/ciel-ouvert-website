@@ -72,6 +72,7 @@ export const episodes: Episode[] = [
     description: "MERAKI propose des cours sportifs gratuits, encadrés par des professionnels, pour les jeunes et les personnes vulnérables du Canton de Genève.",
     category: "Sport",
     logo: "/images/logos/meraki.png",
+    videoUrl: "https://youtu.be/_85RsDQxY70",
   },
   {
     number: 7,
