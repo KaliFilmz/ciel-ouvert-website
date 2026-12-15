@@ -82,6 +82,7 @@ export const episodes: Episode[] = [
     description: "Découvrir accompagne les personnes migrantes qualifiées — principalement des femmes — dans leurs démarches d'insertion professionnelle en Suisse.",
     category: "Insertion",
     logo: "/images/logos/decouvrir.svg",
+    videoUrl: "https://youtu.be/0GkQn4IX5SE",
   },
   {
     number: 8,
